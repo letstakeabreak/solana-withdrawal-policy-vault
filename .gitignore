@@ -1,0 +1,9 @@
+node_modules/
+.agy/
+.env*
+*keypair*
+*.pem
+/target/*
+!/target/deploy/
+/target/deploy/*
+!/target/deploy/vault_guard.so

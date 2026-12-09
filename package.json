@@ -1,0 +1,17 @@
+{
+  "name": "vault-guard",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:program": "cargo build-sbf --manifest-path programs/vault_guard/Cargo.toml",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "demo": "node --import tsx scripts/demo.ts"
+  },
+  "dependencies": {
+    "@solana-program/system": "^0.16.0",
+    "@solana-program/token": "^0.18.0",
+    "@solana/kit": "^8.6.0",
+    "litesvm": "^1.6.3",
+    "tsx": "^4.23.15"
+  }
+}
